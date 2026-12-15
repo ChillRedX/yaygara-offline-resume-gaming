@@ -16,7 +16,7 @@ const track = mock(() => {});
 const sendTelemetry = mock(() => {});
 mock.module('@/lib/analytics', () => ({ track }));
 mock.module('@/lib/telemetry', () => ({ sendTelemetry }));
-const { useGameStore } = await import('./useGameStore');
+const { loadSavedMatch, useGameStore } = await import('./useGameStore');
 
 const words: Word[] = [
   { term: 'a', hint: '', difficulty: 1 },
@@ -83,6 +83,7 @@ describe('useGameStore', () => {
     }
     expect(store().gameStatus).toBe('game-over');
     expect(store().teams[0].score).toBe(18);
+    expect(loadSavedMatch()).toBeNull();
 
     expect(sendTelemetry).toHaveBeenCalledTimes(1);
     expect(track).toHaveBeenLastCalledWith('game_complete', expect.objectContaining({
@@ -102,6 +103,35 @@ describe('useGameStore', () => {
     expect(name).toBe('game_start');
     expect(props).toMatchObject({ team_count: 2, word_count: 3, custom_deck: false });
     expect(JSON.stringify(props)).not.toContain('Red Fox');
+  });
+
+  test('saves active match progress and restores it after leaving the game', () => {
+    store().handleCorrect();
+    store().tick();
+    const savedMatch = loadSavedMatch();
+    expect(savedMatch).toMatchObject({
+      gameId: store().gameId,
+      gameStatus: 'playing',
+      round: 1,
+      currentTeamIndex: 0,
+      timeLeft: store().timeLeft,
+      teams: store().teams,
+      playedDeckProgress: store().playedDeckProgress,
+    });
+
+    store().resetGame();
+    expect(loadSavedMatch()).toMatchObject({ gameId: savedMatch?.gameId });
+    expect(store().resumeSavedMatch()).toBe(true);
+    expect(store().gameStatus).toBe('playing');
+    expect(store().timeLeft).toBe(savedMatch?.timeLeft);
+    expect(store().currentWord).toEqual(savedMatch?.currentWord);
+  });
+
+  test('starting a new match replaces the previous saved match', () => {
+    const previousGameId = loadSavedMatch()?.gameId;
+    store().startGame(words);
+    expect(store().gameId).not.toBe(previousGameId);
+    expect(loadSavedMatch()?.gameId).toBe(store().gameId);
   });
 });
 

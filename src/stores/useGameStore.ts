@@ -111,7 +111,120 @@ interface GameState {
   resetSetup: () => void;
   resetGame: () => void;
   setDeckPlayedStatus: (deckId: string, played: boolean) => void;
+  resumeSavedMatch: () => boolean;
 }
+type SavedMatch = Pick<GameState,
+  | 'language'
+  | 'teams'
+  | 'selectedDeck'
+  | 'customDeck'
+  | 'selectedWordCount'
+  | 'turnDuration'
+  | 'gameStatus'
+  | 'round'
+  | 'currentTeamIndex'
+  | 'words'
+  | 'unseenWords'
+  | 'guessedWordsThisRound'
+  | 'currentWord'
+  | 'lastGuessedWord'
+  | 'lastPassedWord'
+  | 'wordsGuessedThisTurn'
+  | 'timeLeft'
+  | 'turnEndReason'
+  | 'bonusTime'
+  | 'isPaused'
+  | 'playedDeckProgress'
+  | 'gameId'
+  | 'gameStartTime'
+  | 'activePlaySeconds'
+  | 'totalPasses'
+  | 'totalUndos'
+>;
+const SAVED_MATCH_KEY = 'yaygara-saved-match';
+const ACTIVE_GAME_STATUSES: GameStatus[] = ['get-ready', 'playing', 'turn-summary'];
+const clearSavedMatch = () => {
+  if (typeof localStorage !== 'undefined') localStorage.removeItem(SAVED_MATCH_KEY);
+};
+export const loadSavedMatch = (): SavedMatch | null => {
+  if (typeof localStorage === 'undefined') return null;
+  const serializedMatch = localStorage.getItem(SAVED_MATCH_KEY);
+  if (!serializedMatch) return null;
+  try {
+    const savedMatch: unknown = JSON.parse(serializedMatch);
+    if (
+      typeof savedMatch === 'object' &&
+      savedMatch !== null &&
+      'gameId' in savedMatch &&
+      typeof savedMatch.gameId === 'string' &&
+      'gameStatus' in savedMatch &&
+      ACTIVE_GAME_STATUSES.includes(savedMatch.gameStatus as GameStatus) &&
+      'teams' in savedMatch &&
+      Array.isArray(savedMatch.teams) &&
+      savedMatch.teams.length > 0 &&
+      'words' in savedMatch &&
+      Array.isArray(savedMatch.words)
+    ) {
+      return savedMatch as SavedMatch;
+    }
+    console.error('Saved match data is invalid.');
+  } catch (error) {
+    console.error('Could not read saved match data.', error);
+  }
+  return null;
+};
+const saveMatch = (state: GameState) => {
+  if (
+    state.gameId &&
+    ACTIVE_GAME_STATUSES.includes(state.gameStatus) &&
+    state.teams.length > 0 &&
+    state.words.length > 0
+  ) {
+    const savedMatch: SavedMatch = {
+      language: state.language,
+      teams: state.teams,
+      selectedDeck: state.selectedDeck
+        ? {
+            id: state.selectedDeck.id,
+            name: state.selectedDeck.name,
+            language: state.selectedDeck.language,
+            difficulty: state.selectedDeck.difficulty,
+          }
+        : null,
+      customDeck: state.customDeck
+        ? {
+            id: state.customDeck.id,
+            name: state.customDeck.name,
+            language: state.customDeck.language,
+            difficulty: state.customDeck.difficulty,
+          }
+        : null,
+      selectedWordCount: state.selectedWordCount,
+      turnDuration: state.turnDuration,
+      gameStatus: state.gameStatus,
+      round: state.round,
+      currentTeamIndex: state.currentTeamIndex,
+      words: state.words,
+      unseenWords: state.unseenWords,
+      guessedWordsThisRound: state.guessedWordsThisRound,
+      currentWord: state.currentWord,
+      lastGuessedWord: state.lastGuessedWord,
+      lastPassedWord: state.lastPassedWord,
+      wordsGuessedThisTurn: state.wordsGuessedThisTurn,
+      timeLeft: state.timeLeft,
+      turnEndReason: state.turnEndReason,
+      bonusTime: state.bonusTime,
+      isPaused: state.isPaused,
+      playedDeckProgress: state.playedDeckProgress,
+      gameId: state.gameId,
+      gameStartTime: state.gameStartTime,
+      activePlaySeconds: state.activePlaySeconds,
+      totalPasses: state.totalPasses,
+      totalUndos: state.totalUndos,
+    };
+    localStorage.setItem(SAVED_MATCH_KEY, JSON.stringify(savedMatch));
+  }
+};
 export const useGameStore = create<GameState>()(
   persist(
     immer((set, get) => ({
@@ -196,6 +309,7 @@ export const useGameStore = create<GameState>()(
       setWordCount: (count) => set({ selectedWordCount: count }),
       setTurnDuration: (duration) => set({ turnDuration: duration }),
       startGame: (words) => {
+        clearSavedMatch();
         set((state) => {
           const count = state.selectedWordCount ?? words.length;
           const gameWords = shuffle(words).slice(0, count);
@@ -442,6 +556,14 @@ export const useGameStore = create<GameState>()(
           }
         });
       },
+      resumeSavedMatch: () => {
+        const savedMatch = loadSavedMatch();
+        if (!savedMatch) return false;
+        set((state) => {
+          Object.assign(state, savedMatch);
+        });
+        return true;
+      },
     })),
     {
       name: 'yaygara-storage',
@@ -453,3 +575,11 @@ export const useGameStore = create<GameState>()(
     }
   )
 );
+useGameStore.subscribe((state) => {
+  if (state.gameStatus === 'game-over') {
+    clearSavedMatch();
+  } else {
+    saveMatch(state);
+  }
+});
+export const saveCurrentMatch = () => saveMatch(useGameStore.getState());

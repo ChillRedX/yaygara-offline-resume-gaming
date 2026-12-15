@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { m } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { useGameStore, Language } from '@/stores/useGameStore';
+import { loadSavedMatch, useGameStore, Language } from '@/stores/useGameStore';
 import { useShallow } from 'zustand/react/shallow';
 import { HowToPlayModal } from '@/components/HowToPlayModal';
 import { useTranslations } from '@/hooks/useTranslations';
@@ -61,6 +61,8 @@ const LanguageSelector = () => {
 export function HomePage() {
   const navigate = useNavigate();
   const resetSetup = useGameStore((state) => state.resetSetup);
+  const resumeSavedMatch = useGameStore((state) => state.resumeSavedMatch);
+  const [hasSavedMatch] = useState(() => loadSavedMatch() !== null);
   const [isHowToPlayOpen, setIsHowToPlayOpen] = useState(false);
   const [isAboutOpen, setIsAboutOpen] = useState(false);
   const { t, getLocalizedPath } = useTranslations();
@@ -68,6 +70,11 @@ export function HomePage() {
   const handleStartGame = () => {
     resetSetup();
     navigate(getLocalizedPath('setup'));
+  };
+  const handleResumeGame = () => {
+    if (resumeSavedMatch()) {
+      navigate(getLocalizedPath('play'));
+    }
   };
   return (
     <div className="flex flex-col items-center justify-center h-screen-dvh bg-transparent p-6 text-center overflow-hidden relative">
@@ -111,6 +118,15 @@ export function HomePage() {
           className="w-full space-y-6"
         >
           <LanguageSelector />
+          {hasSavedMatch && (
+            <Button
+              onClick={handleResumeGame}
+              variant="outline"
+              className="w-full text-lg font-bold h-14 rounded-2xl shadow-md"
+            >
+              {t('home.resumeGame')}
+            </Button>
+          )}
           <Button
             onClick={handleStartGame}
             className="w-full text-xl font-bold h-16 bg-sky-500 hover:bg-sky-600 text-white rounded-2xl shadow-lg transition-transform duration-200 hover:scale-105 active:scale-95"

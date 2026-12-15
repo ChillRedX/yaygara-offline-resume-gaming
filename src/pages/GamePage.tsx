@@ -2,7 +2,7 @@ import React, { useEffect, useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { m, AnimatePresence } from 'framer-motion';
 import { Check, X, Undo2, LogOut } from 'lucide-react';
-import { useGameStore, gameEventProps } from '@/stores/useGameStore';
+import { saveCurrentMatch, useGameStore, gameEventProps } from '@/stores/useGameStore';
 import { track } from '@/lib/analytics';
 import { useShallow } from 'zustand/react/shallow';
 import { Button } from '@/components/ui/button';
@@ -104,11 +104,11 @@ const PlayingScreen = () => {
       }
     };
 
-    window.addEventListener('visibilitychange', handleVisibilityChange);
+    document.addEventListener('visibilitychange', handleVisibilityChange);
     window.addEventListener('blur', handlePause);
 
     return () => {
-      window.removeEventListener('visibilitychange', handleVisibilityChange);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
       window.removeEventListener('blur', handlePause);
     };
   }, [gameStatus, isEndGameModalOpen, setIsPaused]);
@@ -238,6 +238,17 @@ export function GamePage() {
   const currentTeamIndex = useGameStore(useShallow((state) => state.currentTeamIndex));
   const navigate = useNavigate();
   const { language, getLocalizedPath } = useTranslations();
+  useEffect(() => {
+    const saveWhenHidden = () => {
+      if (document.visibilityState === 'hidden') saveCurrentMatch();
+    };
+    document.addEventListener('visibilitychange', saveWhenHidden);
+    window.addEventListener('pagehide', saveCurrentMatch);
+    return () => {
+      document.removeEventListener('visibilitychange', saveWhenHidden);
+      window.removeEventListener('pagehide', saveCurrentMatch);
+    };
+  }, []);
   useEffect(() => {
     if (gameStatus === 'game-over') {
       navigate(getLocalizedPath('score'));
