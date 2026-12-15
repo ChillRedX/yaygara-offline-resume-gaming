@@ -10,7 +10,6 @@ import { WordCard } from '@/components/WordCard';
 import { TimerCircle } from '@/components/TimerCircle';
 import { useTranslations } from '@/hooks/useTranslations';
 import { TurnSummaryScreen } from '@/components/TurnSummaryScreen';
-import { EndGameModal } from '@/components/EndGameModal';
 import { VisibilityPauseModal } from '@/components/VisibilityPauseModal';
 import { hexToHsl } from '@/lib/utils';
 const GetReadyScreen = () => {
@@ -76,11 +75,10 @@ const PlayingScreen = () => {
 
   const { t } = useTranslations();
   const navigate = useNavigate();
-  const [isEndGameModalOpen, setIsEndGameModalOpen] = useState(false);
   const [isActionLocked, setIsActionLocked] = useState(false);
   useEffect(() => {
     let timer: ReturnType<typeof setInterval>;
-    if (gameStatus === 'playing' && !isEndGameModalOpen && !isPaused) {
+    if (gameStatus === 'playing' && !isPaused) {
       timer = setInterval(() => {
         tick();
       }, 1000);
@@ -88,11 +86,11 @@ const PlayingScreen = () => {
     return () => {
       if (timer) clearInterval(timer);
     };
-  }, [tick, gameStatus, isEndGameModalOpen, isPaused]);
+  }, [tick, gameStatus, isPaused]);
 
   useEffect(() => {
     const handlePause = () => {
-      if (gameStatus === 'playing' && !isEndGameModalOpen) {
+      if (gameStatus === 'playing') {
         setIsPaused('visibility');
       }
     };
@@ -110,7 +108,7 @@ const PlayingScreen = () => {
       document.removeEventListener('visibilitychange', handleVisibilityChange);
       window.removeEventListener('blur', handlePause);
     };
-  }, [gameStatus, isEndGameModalOpen, setIsPaused]);
+  }, [gameStatus, setIsPaused]);
   useEffect(() => {
     if (timeLeft <= 0 && gameStatus === 'playing') {
       endTurn();
@@ -118,7 +116,7 @@ const PlayingScreen = () => {
   }, [timeLeft, endTurn, gameStatus]);
   const { language, getLocalizedPath } = useTranslations();
 
-  const handleConfirmEndGame = () => {
+  const handleExitGame = () => {
     const state = useGameStore.getState();
     track('game_abandon', { ...gameEventProps(state), round: state.round });
     saveCurrentMatch();
@@ -138,7 +136,7 @@ const PlayingScreen = () => {
   };
 
   const handleTimerClick = () => {
-    if (!isActionLocked && !isEndGameModalOpen && !isPaused && currentWord && unseenWords.length > 0) {
+    if (!isActionLocked && !isPaused && currentWord && unseenWords.length > 0) {
       // Skip current word
       handleActionClick('pass');
       // Pause the game (this opens the modal)
@@ -164,7 +162,7 @@ const PlayingScreen = () => {
       <Button
         variant="ghost"
         size="icon"
-        onClick={() => setIsEndGameModalOpen(true)}
+        onClick={handleExitGame}
         className="absolute top-0 right-0 h-12 w-12 rounded-full text-slate-800 dark:text-white/80 hover:bg-black/10 dark:hover:bg-white/10"
         aria-label="End Game"
       >
@@ -175,7 +173,7 @@ const PlayingScreen = () => {
         duration={turnDuration}
         color={currentTeam.color}
         className="w-32 h-32"
-        isPaused={isEndGameModalOpen || !!isPaused}
+        isPaused={!!isPaused}
         onClick={handleTimerClick}
       />
       <div className="flex-grow flex items-center justify-center w-full my-6">
@@ -193,7 +191,7 @@ const PlayingScreen = () => {
       <div className="relative grid grid-cols-2 gap-4 w-full">
         <Button
           onClick={() => handleActionClick('pass')}
-          disabled={!currentWord || isActionLocked || unseenWords.length === 0 || isEndGameModalOpen || !!isPaused}
+          disabled={!currentWord || isActionLocked || unseenWords.length === 0 || !!isPaused}
           className="h-24 bg-yellow-500 hover:bg-yellow-600 text-white rounded-3xl shadow-lg text-3xl font-bold"
         >
           <X className="w-12 h-12" />
@@ -201,7 +199,7 @@ const PlayingScreen = () => {
         <div className="absolute inset-0 flex justify-center items-center pointer-events-none">
           <Button
             onClick={undoLastAction}
-            disabled={(!lastGuessedWord && !lastPassedWord) || isEndGameModalOpen || !!isPaused}
+            disabled={(!lastGuessedWord && !lastPassedWord) || !!isPaused}
             variant="outline"
             className="h-14 w-14 rounded-full border-0 disabled:hidden z-20 pointer-events-auto shadow-md"
             style={undoBgStyle}
@@ -212,17 +210,12 @@ const PlayingScreen = () => {
         </div>
         <Button
           onClick={() => handleActionClick('correct')}
-          disabled={!currentWord || isActionLocked || isEndGameModalOpen || !!isPaused}
+          disabled={!currentWord || isActionLocked || !!isPaused}
           className="h-24 bg-green-500 hover:bg-green-600 text-white rounded-3xl shadow-lg text-3xl font-bold"
         >
           <Check className="w-12 h-12" />
         </Button>
       </div>
-      <EndGameModal
-        isOpen={isEndGameModalOpen}
-        onClose={() => setIsEndGameModalOpen(false)}
-        onConfirm={handleConfirmEndGame}
-      />
       <VisibilityPauseModal
         isOpen={!!isPaused}
         pauseReason={isPaused}
