@@ -1,0 +1,228 @@
+{
+  "id": "uygarligin-izleri.tr",
+  "name": "Uygarlığın izleri (Tarihi kişiler)",
+  "language": "tr",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Charles Darwin",
+      "hint": "Doğal seçilim kavramıyla türlerin kökenini açıklayan doğa bilimci",
+      "difficulty": 2
+    },
+    {
+      "term": "Aristo",
+      "hint": "Batı felsefesinin temellerini atan, mantığın sistematik kurucusu",
+      "difficulty": 3
+    },
+    {
+      "term": "Napolyon Bonapart",
+      "hint": "Avrupa'yı sarsan Fransız imparatoru ve strateji dehası",
+      "difficulty": 2
+    },
+    {
+      "term": "Julius Caesar",
+      "hint": "Roma Cumhuriyeti’nden imparatorluğa geçişin askeri lideri",
+      "difficulty": 2
+    },
+    {
+      "term": "Platon",
+      "hint": "Mağara alegorisiyle bilinen antik filozof",
+      "difficulty": 3
+    },
+    {
+      "term": "Kleopatra",
+      "hint": "Mısır’ın son kraliçesi, Roma’yı büyüleyen kadın",
+      "difficulty": 2
+    },
+    {
+      "term": "William Shakespeare",
+      "hint": "Trajediler ve sonelerle insan doğasını betimleyen yazar",
+      "difficulty": 2
+    },
+    {
+      "term": "Albert Einstein",
+      "hint": "Görelilik teorisiyle evren anlayışını kökten değiştiren fizikçi",
+      "difficulty": 2
+    },
+    {
+      "term": "George Washington",
+      "hint": "Amerikan Devrimi’nin başkomutanı ve ilk başkan",
+      "difficulty": 1
+    },
+    {
+      "term": "Christopher Columbus",
+      "hint": "Atlantik’i aşarak Yeni Dünya’ya ulaşan kâşif",
+      "difficulty": 1
+    },
+    {
+      "term": "Isaac Newton",
+      "hint": "Evrensel çekim yasasını formüle eden bilimsel devrim figürü",
+      "difficulty": 2
+    },
+    {
+      "term": "Sigmund Freud",
+      "hint": "Bilinçaltı kavramını kuramsallaştıran psikanaliz öncüsü",
+      "difficulty": 3
+    },
+    {
+      "term": "Louis Pasteur",
+      "hint": "Mikropların hastalıklara neden olduğunu kanıtlayan kimyager",
+      "difficulty": 2
+    },
+    {
+      "term": "Mozart",
+      "hint": "Klasik müziğin dehası, doğaçlama ustası besteci",
+      "difficulty": 2
+    },
+    {
+      "term": "Arşimet",
+      "hint": "Su taşırma ilkesiyle bilinen antik bilim insanı",
+      "difficulty": 1
+    },
+    {
+      "term": "Galileo Galilei",
+      "hint": "Teleskopla gökyüzünü gözleyen ve dünyanın düz olduğunu söyleyen bilim insanı",
+      "difficulty": 2
+    },
+    {
+      "term": "Muhammed",
+      "hint": "İslam peygamberi ve monoteizmin son halkası",
+      "difficulty": 2
+    },
+    {
+      "term": "Buda",
+      "hint": "Aydınlanmaya ulaşarak ıstırabın sonunu öğreten bilge",
+      "difficulty": 2
+    },
+    {
+      "term": "Büyük İskender",
+      "hint": "Asya’yı fethedip kültürleri harmanlayan genç kral",
+      "difficulty": 2
+    },
+    {
+      "term": "Mikelanj",
+      "hint": "Davud heykeliyle ölümsüzleşen Rönesans sanatçısı",
+      "difficulty": 2
+    },
+    {
+      "term": "Nelson Mandela",
+      "hint": "Güney Afrika Cumhuriyeti'nin özgürlüğün sembolü",
+      "difficulty": 1
+    },
+    {
+      "term": "Abraham Lincoln",
+      "hint": "Köleliği kaldıran ve Amerika’yı birleştiren başkan",
+      "difficulty": 1
+    },
+    {
+      "term": "Martin Luther King",
+      "hint": "Bir rüyası olan insan hakları savunucusu",
+      "difficulty": 1
+    },
+    {
+      "term": "Thomas Edison",
+      "hint": "Ampulü ticarileştiren ve fonografı icat eden mucit",
+      "difficulty": 1
+    },
+    {
+      "term": "Nikola Tesla",
+      "hint": "Alternatif akımın babası, unutulmuş dâhi mucit",
+      "difficulty": 2
+    },
+    {
+      "term": "Gutenberg",
+      "hint": "Matbaa devrimini başlatarak bilginin yayılmasını sağlayan zanaatkâr",
+      "difficulty": 2
+    },
+    {
+      "term": "Pisagor",
+      "hint": "Müzikteki armoniyi sayılarla açıklayan ve özel bir üçgene adını veren düşünür",
+      "difficulty": 2
+    },
+    {
+      "term": "Hypatia",
+      "hint": "Bilimin kadın öncülerinden, İskenderiye’nin son bilgesi",
+      "difficulty": 3
+    },
+    {
+      "term": "Kraliçe Victoria",
+      "hint": "Sanayi devrimi dönemine adını veren İngiliz hükümdar",
+      "difficulty": 1
+    },
+    {
+      "term": "Frida Kahlo",
+      "hint": "Acısını tuvallerine işleyen Meksikalı kadın ressam",
+      "difficulty": 2
+    },
+    {
+      "term": "Beethoven",
+      "hint": "Sağırken bile müzik tarihini değiştiren besteci",
+      "difficulty": 2
+    },
+    {
+      "term": "Cengiz Han",
+      "hint": "Asya’yı baştan sona fetheden bozkır imparatoru",
+      "difficulty": 2
+    },
+    {
+      "term": "Karl Marx",
+      "hint": "Tarihi sınıf mücadelesiyle açıklayan düşünür",
+      "difficulty": 2
+    },
+    {
+      "term": "Wright Kardeşler",
+      "hint": "İlk motorlu uçuşu gerçekleştiren havacılık öncüleri",
+      "difficulty": 1
+    },
+    {
+      "term": "Kraliçe Isabella",
+      "hint": "Yeni Dünya keşfini finanse eden İspanyol hükümdar",
+      "difficulty": 2
+    },
+    {
+      "term": "Konfüçyüs",
+      "hint": "Ahlaki düzen ve erdem üzerine sistem kuran Çinli bilge",
+      "difficulty": 2
+    },
+    {
+      "term": "Kopernik",
+      "hint": "Güneş merkezli evren modelini formüle eden astronom",
+      "difficulty": 2
+    },
+    {
+      "term": "Henry Ford",
+      "hint": "Otomobil üretiminde seri hattı sistemini kuran sanayici",
+      "difficulty": 1
+    },
+    {
+      "term": "Lenin",
+      "hint": "Ekim Devrimi’yle tarihin akışını değiştiren devrimci",
+      "difficulty": 2
+    },
+    {
+      "term": "Mao Zedong",
+      "hint": "Kültür devrimiyle Çin’i yeniden biçimlendiren lider",
+      "difficulty": 2
+    },
+    {
+      "term": "Adolf Hitler",
+      "hint": "Üstün ırkı savunan ve dünyayı savaşa sürükleyen diktatör",
+      "difficulty": 3
+    },
+    {
+      "term": "Margaret Thatcher",
+      "hint": "‘Demir Lady’ lakabıyla bilinen İngiliz başbakanı",
+      "difficulty": 1
+    },
+    {
+      "term": "Gandhi",
+      "hint": "Pasif direnişin sembolü olan, Hindistan bağımsızlık mücadelesinin simge isimi",
+      "difficulty": 1
+    },
+    {
+      "term": "Immanuel Kant",
+      "hint": "Ödev ahlakı anlayışını ortaya koyan Aydınlanma Çağı'nın en etkili Alman filozofu",
+      "difficulty": 3
+    }
+  ]
+}

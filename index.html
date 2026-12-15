@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<!--
+    Name: Yaygara
+    Author: Mert S. Kaplan, mail@mertskaplan.com
+    Licence: GNU GPLv3
+    Source: https://github.com/mertskaplan/yaygara
+-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yaygara | Fun party game based on narration and guessing</title>
+  <meta name="author" content="Mert S. Kaplan, mail@mertskaplan.com">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Fun party game based on narration and guessing">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yaygara.mertskaplan.com/">
+  <meta property="og:title" content="Yaygara: Fun party game based on narration and guessing">
+  <meta property="og:description" content="Fun party game based on narration and guessing">
+  <meta property="og:image" content="/image.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Yaygara">
+  <meta name="google" content="notranslate">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="icon" href="/icons/icon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/icons/icon-192x192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/icons/icon-512x512.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/icons/icon-180x180.png" sizes="180x180" type="image/png">
+  <link rel="preload" as="image" href="/yaygara.svg" fetchpriority="high">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap"
+    as="style">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Game",
+    "name": "Yaygara",
+    "description": "Fun party game based on narration and guessing, played by passing a single device among players.",
+    "url": "https://yaygara.mertskaplan.com",
+    "image": "https://yaygara.mertskaplan.com/image.png",
+    "genre": ["Party Game", "Word Game", "Team-Based Game", "Communication Limits", "Acting", "Role Playing", "Open Drafting"],
+    "numberOfPlayers": {
+      "@type": "QuantitativeValue",
+      "minValue": 4,
+      "maxValue": 16
+    },
+    "gameLocation": "Offline",
+    "typicalAgeRange": "12-99",
+    "inLanguage": ["en", "tr"],
+    "isAccessibleForFree": true,
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Party Players"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Mert S. Kaplan"
+    }
+  }
+  </script>
+  <script src="/env.js"></script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>

@@ -1,0 +1,258 @@
+{
+  "id": "argo.tr",
+  "name": "Öt bakalım (Argo destesi)",
+  "language": "tr",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "abazan",
+      "hint": "Cinsel açlık çeken, libidosu doymayan kişi",
+      "difficulty": 2
+    },
+    {
+      "term": "afili",
+      "hint": "Gösterişli, dikkat çeken",
+      "difficulty": 1
+    },
+    {
+      "term": "alet",
+      "hint": "Cinsel organ",
+      "difficulty": 2
+    },
+    {
+      "term": "andaval",
+      "hint": "Saf, enayi",
+      "difficulty": 2
+    },
+    {
+      "term": "araklamak",
+      "hint": "Çalmak",
+      "difficulty": 1
+    },
+    {
+      "term": "avanta",
+      "hint": "Önde olmak, avantaj sağlamak",
+      "difficulty": 2
+    },
+    {
+      "term": "bafilemek",
+      "hint": "Cinsel ilişkide bulunmak",
+      "difficulty": 3
+    },
+    {
+      "term": "beleş",
+      "hint": "Bedava",
+      "difficulty": 1
+    },
+    {
+      "term": "bodoslama dalmak",
+      "hint": "Düşünmeden ve doğruca girişmek",
+      "difficulty": 2
+    },
+    {
+      "term": "çiroz",
+      "hint": "Çok zayıf, sıska kişi",
+      "difficulty": 2
+    },
+    {
+      "term": "dandik",
+      "hint": "Sahte, kalitesiz",
+      "difficulty": 1
+    },
+    {
+      "term": "daniska",
+      "hint": "En iyisi",
+      "difficulty": 2
+    },
+    {
+      "term": "dikizlemek",
+      "hint": "Gizlice bakmak",
+      "difficulty": 2
+    },
+    {
+      "term": "erketeye yatmak",
+      "hint": "Gözcülük yapmak",
+      "difficulty": 3
+    },
+    {
+      "term": "faça",
+      "hint": "Yüz",
+      "difficulty": 1
+    },
+    {
+      "term": "falçata",
+      "hint": "Bıçak",
+      "difficulty": 1
+    },
+    {
+      "term": "feriştah",
+      "hint": "En iyisi, usta",
+      "difficulty": 2
+    },
+    {
+      "term": "finito",
+      "hint": "Son, bitmiş",
+      "difficulty": 1
+    },
+    {
+      "term": "folloş",
+      "hint": "Yaşlı fahişe",
+      "difficulty": 3
+    },
+    {
+      "term": "fondip",
+      "hint": "Sonuna kadar içme",
+      "difficulty": 2
+    },
+    {
+      "term": "fortçu",
+      "hint": "Sürtünerek taciz eden kişi",
+      "difficulty": 3
+    },
+    {
+      "term": "fos",
+      "hint": "Boş, değersiz",
+      "difficulty": 1
+    },
+    {
+      "term": "gacı",
+      "hint": "Kadın",
+      "difficulty": 1
+    },
+    {
+      "term": "gebeş",
+      "hint": "Aptal",
+      "difficulty": 2
+    },
+    {
+      "term": "haybeye",
+      "hint": "Boşuna, nafile",
+      "difficulty": 1
+    },
+    {
+      "term": "ispiyoncu",
+      "hint": "Laf taşıyan kişi",
+      "difficulty": 2
+    },
+    {
+      "term": "kanka",
+      "hint": "Dost, arkadaş",
+      "difficulty": 1
+    },
+    {
+      "term": "katakulli",
+      "hint": "Hile yapmak, dolap çevirmek",
+      "difficulty": 2
+    },
+    {
+      "term": "kel alaka",
+      "hint": "Bağlam taşımayan, ilgisiz",
+      "difficulty": 2
+    },
+    {
+      "term": "keriz",
+      "hint": "Aptal, kolay kandırılan kişi",
+      "difficulty": 2
+    },
+    {
+      "term": "godoş",
+      "hint": "Pezevenk",
+      "difficulty": 3
+    },
+    {
+      "term": "kodes",
+      "hint": "Hapishane",
+      "difficulty": 2
+    },
+    {
+      "term": "kofti",
+      "hint": "İşe yaramaz, kötü",
+      "difficulty": 2
+    },
+    {
+      "term": "kolpa",
+      "hint": "Sahte, uydurma",
+      "difficulty": 2
+    },
+    {
+      "term": "kopil",
+      "hint": "Çocuk, genç",
+      "difficulty": 1
+    },
+    {
+      "term": "lavuk",
+      "hint": "Erkek kişi, adam",
+      "difficulty": 1
+    },
+    {
+      "term": "madik atmak",
+      "hint": "Hile yapmak, kandırmak",
+      "difficulty": 2
+    },
+    {
+      "term": "malafat",
+      "hint": "Erkek cinsel organı",
+      "difficulty": 2
+    },
+    {
+      "term": "mangır",
+      "hint": "Para",
+      "difficulty": 1
+    },
+    {
+      "term": "manita",
+      "hint": "Metres, sevgili",
+      "difficulty": 2
+    },
+    {
+      "term": "mikili film",
+      "hint": "Pornografik video içeriği",
+      "difficulty": 3
+    },
+    {
+      "term": "moruk",
+      "hint": "Yaşlı kişi",
+      "difficulty": 1
+    },
+    {
+      "term": "naş",
+      "hint": "Hadi yürü git anlamında",
+      "difficulty": 2
+    },
+    {
+      "term": "papel",
+      "hint": "Para",
+      "difficulty": 1
+    },
+    {
+      "term": "paspal",
+      "hint": "Kötü giyinen, savruk kişi",
+      "difficulty": 2
+    },
+    {
+      "term": "racon",
+      "hint": "Kural, yöntem, yol",
+      "difficulty": 2
+    },
+    {
+      "term": "röntgenci",
+      "hint": "Gizlice gözetleyen",
+      "difficulty": 2
+    },
+    {
+      "term": "soteye yatmak",
+      "hint": "Pusuya düşürmek, gizlenmek",
+      "difficulty": 3
+    },
+    {
+      "term": "volta atmak",
+      "hint": "Hapishanede bir aşağı bir yukarı yürümek",
+      "difficulty": 2
+    },
+    {
+      "term": "zokayı yutmak",
+      "hint": "Tuzağa düşmek, kandırılmak",
+      "difficulty": 3
+    }
+  ]
+}

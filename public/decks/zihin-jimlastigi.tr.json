@@ -1,0 +1,183 @@
+{
+  "id": "zihin-jimlastigi.tr",
+  "name": "Zihin jimlastiği",
+  "language": "tr",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Timsah gözyaşları",
+      "hint": "Samimi olmayan, gösteriş için ağlama",
+      "difficulty": 2
+    },
+    {
+      "term": "Kahin",
+      "hint": "Geleceği bildiğine inanılan kişi",
+      "difficulty": 2
+    },
+    {
+      "term": "Portal",
+      "hint": "Farklı bir yere veya dünyaya açılan geçit",
+      "difficulty": 1
+    },
+    {
+      "term": "Ayrılık Çeşmesi",
+      "hint": "Vedalaşmaların sembolü olmuş İstanbul'daki tarihi yer",
+      "difficulty": 3
+    },
+    {
+      "term": "Tesadüf",
+      "hint": "Planlanmamış şekilde meydana gelen olay",
+      "difficulty": 1
+    },
+    {
+      "term": "Tabula Rasa",
+      "hint": "İnsanın doğuştan boş bir zihinle geldiği görüşü",
+      "difficulty": 3
+    },
+    {
+      "term": "Golem",
+      "hint": "Taş ya da çamurdan yapılmış, büyüyle canlandırılan efsanevi varlık",
+      "difficulty": 3
+    },
+    {
+      "term": "Sınır taşı",
+      "hint": "Toprak veya mülk alanını gösteren işaret",
+      "difficulty": 1
+    },
+    {
+      "term": "Turing testi",
+      "hint": "Bir makinenin insan gibi düşünüp düşünemediğini sınama işlemi",
+      "difficulty": 3
+    },
+    {
+      "term": "Şurup",
+      "hint": "Genellikle ilaç veya içecek olarak kullanılan tatlı, yoğun bir sıvı",
+      "difficulty": 1
+    },
+    {
+      "term": "Tiryaki",
+      "hint": "Bir şeye alışkanlık derecesinde bağlı olan kişi",
+      "difficulty": 2
+    },
+    {
+      "term": "Göbek bağı",
+      "hint": "Annenin karnındaki bebeğine besin aktarmasını sağlayan yaşamsal doku",
+      "difficulty": 1
+    },
+    {
+      "term": "Samanlık",
+      "hint": "Köylerde hayvanların yiyeceklerinin biriktirildiği yapı",
+      "difficulty": 1
+    },
+    {
+      "term": "Teslis inancı",
+      "hint": "Hristiyanlıkta Baba, Oğul ve Kutsal Ruh’un birliği öğretisi",
+      "difficulty": 3
+    },
+    {
+      "term": "Dede Korkut",
+      "hint": "Türk destan geleneğinin bilge anlatıcısı",
+      "difficulty": 2
+    },
+    {
+      "term": "Elçi",
+      "hint": "Bir ülkeyi başka bir ülkede temsil eden görevli",
+      "difficulty": 1
+    },
+    {
+      "term": "Kıyamet",
+      "hint": "Dünyanın sonu; büyük yıkım günü",
+      "difficulty": 2
+    },
+    {
+      "term": "Mücevher",
+      "hint": "Kıymetli taşlardan yapılmış süs eşyası",
+      "difficulty": 1
+    },
+    {
+      "term": "Balta girmemiş orman",
+      "hint": "İnsanın müdahale etmediği vahşi doğa",
+      "difficulty": 2
+    },
+    {
+      "term": "Ruh ikizi",
+      "hint": "Kendini duygusal olarak tamamladığına inanılan kişi",
+      "difficulty": 1
+    },
+    {
+      "term": "Suikast",
+      "hint": "Planlı bir şekilde birini öldürme girişimi",
+      "difficulty": 2
+    },
+    {
+      "term": "Günah keçisi",
+      "hint": "Suçun ya da hatanın yükünün birine atılması anlamındaki deyim",
+      "difficulty": 2
+    },
+    {
+      "term": "İhtişam",
+      "hint": "Görkem, şaşaalı güzellik veya zenginlik",
+      "difficulty": 1
+    },
+    {
+      "term": "Retorik",
+      "hint": "Etkileyici konuşma ve ikna sanatı",
+      "difficulty": 3
+    },
+    {
+      "term": "Mamak",
+      "hint": "Ankara'nın gecekonduları ile bilinen bir ilçesi",
+      "difficulty": 2
+    },
+    {
+      "term": "Doğal seçilim",
+      "hint": "Evrimde, çevreye en iyi uyum sağlayan canlıların hayatta kalması ilkesi",
+      "difficulty": 3
+    },
+    {
+      "term": "Kripto para",
+      "hint": "Blok zinciri teknolojisiyle üretilen dijital değişim aracı",
+      "difficulty": 2
+    },
+    {
+      "term": "Şemsiye",
+      "hint": "Yağmurdan veya güneşten koruyan açılır kapanır nesne",
+      "difficulty": 1
+    },
+    {
+      "term": "Eskrim",
+      "hint": "Kılıçla yapılan bir dövüş sporu",
+      "difficulty": 2
+    },
+    {
+      "term": "Ölümcül Deney",
+      "hint": "Canlıları zombiye çeviren tehlikeli bir kimyasal teste ile ilgili ünlü film serisi",
+      "difficulty": 2
+    },
+    {
+      "term": "Şapka çıkarmak",
+      "hint": "Birine saygı veya hayranlık göstermek anlamındaki deyim",
+      "difficulty": 1
+    },
+    {
+      "term": "Kadraj",
+      "hint": "Bir sahnenin veya görüntünün seçilen çerçevesi",
+      "difficulty": 2
+    },
+    {
+      "term": "Tekel",
+      "hint": "Bir mal veya hizmetin üretim ve satışında bir merkezde toplanması",
+      "difficulty": 3
+    },
+    {
+      "term": "Mutasyon",
+      "hint": "Genetik yapıda rastgele değişim",
+      "difficulty": 3
+    },
+    {
+      "term": "Bilişim",
+      "hint": "Enformasyon ve haberleşme teknolojileri",
+      "difficulty": 2
+    }
+  ]
+}

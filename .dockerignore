@@ -1,0 +1,11 @@
+# Git
+.git
+.gitignore
+# Build output & cache
+dist
+.vite
+node_modules
+npm-debug.log
+# IDE/Editor specific
+.vscode
+.idea

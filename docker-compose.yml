@@ -1,0 +1,8 @@
+services:
+  yaygara:
+    build: .
+    image: mertskaplan/yaygara:latest
+    container_name: yaygara
+    ports:
+      - "8727:80"
+    restart: unless-stopped

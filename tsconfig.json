@@ -1,0 +1,24 @@
+{
+	"files": [],
+	"references": [
+		{
+			"path": "./tsconfig.app.json"
+		},
+		{
+			"path": "./tsconfig.node.json"
+		}
+	],
+	"compilerOptions": {
+		"incremental": true,
+		"baseUrl": ".",
+		"paths": {
+			"@/*": [
+				"./src/*"
+			],
+            "@shared/*": [
+                "./shared/*"
+            ]
+		},
+        "skipLibCheck": true
+	}
+}

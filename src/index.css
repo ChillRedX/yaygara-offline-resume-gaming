@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --background: 0 0% 100%;
+    /* white */
+    --foreground: 224 71.4% 4.1%;
+    --primary: 201 99% 41%;
+    /* #0189d0 */
+    --primary-foreground: 0 0% 98%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --border: 0 0% 89.8%;
+    --ring: 201 99% 41%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --accent: 42 97% 53%;
+    /* #fbb712 (Yellow) */
+    --accent-foreground: 0 0% 9%;
+    --destructive: 338 100% 40%;
+    /* #cc004c */
+    --destructive-foreground: 0 0% 98%;
+    --input: 0 0% 89.8%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 240 10% 20%;
+    /* Saturated #333-like gray */
+    --foreground: 210 40% 98%;
+    /* Soft white */
+    --primary: 201 99% 41%;
+    --primary-foreground: 210 40% 98%;
+    --muted: 240 10% 28%;
+    --muted-foreground: 215 15% 75%;
+    --border: 240 10% 32%;
+    --ring: 201 99% 41%;
+    --card: 240 10% 23%;
+    /* Slightly lighter than background */
+    --card-foreground: 210 40% 98%;
+    --popover: 240 10% 23%;
+    --popover-foreground: 210 40% 98%;
+    --secondary: 240 10% 28%;
+    --secondary-foreground: 210 40% 98%;
+    --accent: 42 97% 53%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 338 100% 40%;
+    --destructive-foreground: 210 40% 98%;
+    --input: 240 10% 28%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    background-image:
+      radial-gradient(at 0% 0%, hsla(201, 100%, 94%, 1) 0px, transparent 50%),
+      radial-gradient(at 50% 0%, hsla(250, 70%, 94%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(320, 70%, 95%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(201, 100%, 94%, 1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, hsla(250, 70%, 94%, 1) 0px, transparent 50%);
+    background-attachment: fixed;
+    @apply text-foreground;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    text-rendering: optimizeLegibility;
+    font-family: 'Nunito', sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  input, textarea {
+    user-select: auto;
+    -webkit-user-select: auto;
+  }
+
+  .dark body {
+    background-color: hsl(var(--background));
+    background-image:
+      radial-gradient(at 0% 0%, hsla(240, 10% , 22%, 1) 0px, transparent 50%),
+      radial-gradient(at 50% 0%, hsla(240, 10%, 20%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(240, 10%, 22%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(240, 10%, 20%, 1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, hsla(240, 10%, 22%, 1) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+.h-full-vh {
+  height: 100dvh;
+}
+
+.h-screen-dvh {
+  height: 100dvh;
+}
+
+.h-setup-content {
+  @apply flex-1 overflow-y-auto;
+}

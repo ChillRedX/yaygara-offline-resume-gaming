@@ -1,0 +1,188 @@
+{
+  "id": "karanlik-seruven.tr",
+  "name": "Karanlık serüven destesi",
+  "language": "tr",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Lord Voldemort",
+      "hint": "Bir kara büyücünün adı, sihir dünyasında adından bile bahsedilmemesi gereken bir figür.",
+      "difficulty": 3
+    },
+    {
+      "term": "Kuru kafa",
+      "hint": "Genellikle tehlike, ölüm veya gerilimle özdeşleşen bir sembol.",
+      "difficulty": 1
+    },
+    {
+      "term": "Guy Fawkes",
+      "hint": "1605'te İngiltere'de hükümetin binalarını havaya uçurmayı planlayan tarihi figür.",
+      "difficulty": 2
+    },
+    {
+      "term": "Karındeşen Jack",
+      "hint": "19. yüzyılda Londra'da korku salan, kimliği meçhul katil.",
+      "difficulty": 3
+    },
+    {
+      "term": "Elm Sokağında Kâbus",
+      "hint": "Rüyalarda öldürmeye çalışan, dişleri ve tırnaklarıyla korkutan bir figür.",
+      "difficulty": 2
+    },
+    {
+      "term": "Medusa",
+      "hint": "Yunan mitolojisinde taşlaştıran bakışlarıyla ünlü canavar.",
+      "difficulty": 2
+    },
+    {
+      "term": "İkarus",
+      "hint": "Yunan mitolojisinde güneşe yaklaşarak düşen hayvanın trajik hikayesi.",
+      "difficulty": 3
+    },
+    {
+      "term": "Yapay zeka",
+      "hint": "İnsan zekasına benzer şekilde çalışan, ancak insanlar tarafından yaratılan bir teknoloji.",
+      "difficulty": 2
+    },
+    {
+      "term": "Blockchain",
+      "hint": "Dijital verilerin güvenli ve şeffaf bir şekilde saklanmasını sağlayan bir teknoloji.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kurtuluş Savaşı",
+      "hint": "Türk milletinin bağımsızlık için verdiği savaş.",
+      "difficulty": 2
+    },
+    {
+      "term": "İttihat ve Terakki",
+      "hint": "Osmanlı İmparatorluğu'nun son döneminde etkin olan, modernleşmeyi savunan siyasi hareket.",
+      "difficulty": 3
+    },
+    {
+      "term": "Çanakkale",
+      "hint": "Birinci Dünya Savaşı'nda, Türklerin büyük bir direniş gösterdiği önemli bir savaş.",
+      "difficulty": 1
+    },
+    {
+      "term": "Demokles'in kılıcı",
+      "hint": "Üzerinde ölüm tehditiyle yaşayan bir kişinin simgesel bir hikayesi.",
+      "difficulty": 3
+    },
+    {
+      "term": "Faşizm",
+      "hint": "Totaliter bir rejim anlayışı, devletin her yönüyle birey üzerinde baskı kurar.",
+      "difficulty": 3
+    },
+    {
+      "term": "Diktatörlük",
+      "hint": "Tek bir liderin mutlak egemenlik kurduğu yönetim biçimi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Noir film",
+      "hint": "Karakterlerin umutsuz, karanlık bir atmosferde boğulduğu, genellikle suç unsurlarını barındıran sinema türü.",
+      "difficulty": 2
+    },
+    {
+      "term": "Antik Yunan",
+      "hint": "Felsefe, tiyatro ve bilimde büyük katkılar sunan eski medeniyet.",
+      "difficulty": 1
+    },
+    {
+      "term": "Bıçak sırtı",
+      "hint": "Tehlikeli ve hassas bir durumu tanımlayan bir deyim.",
+      "difficulty": 1
+    },
+    {
+      "term": "Büyük buhran",
+      "hint": "1930'larda dünyayı etkileyen büyük ekonomik kriz.",
+      "difficulty": 2
+    },
+    {
+      "term": "Açık hava hapishanesi",
+      "hint": "Bir yerin, insanların özgürce hareket etmeleri beklenirken, kontrol edilen bir alan haline gelmesi.",
+      "difficulty": 3
+    },
+    {
+      "term": "Çekirge",
+      "hint": "Bir tür böcek, korku verici şekilde çok sayıda bir araya geldiğinde felakete neden olabilir.",
+      "difficulty": 1
+    },
+    {
+      "term": "Pasif-agresif davranış",
+      "hint": "Açıkça olumsuz tavırlar yerine, dolaylı yoldan saldırganlık gösterme biçimi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cinsellik",
+      "hint": "İnsanların duyusal ve romantik ilişkileri üzerinden tanımlanan bir kavram.",
+      "difficulty": 1
+    },
+    {
+      "term": "Seks işçiliği",
+      "hint": "Cinsel hizmet karşılığında para kazanan bir meslek",
+      "difficulty": 2
+    },
+    {
+      "term": "Mars'a seyahat",
+      "hint": "İnsanlığın, başka gezegenlere yolculuk yapma hayalini anlatan bir kavram.",
+      "difficulty": 3
+    },
+    {
+      "term": "Savaş psikolojisi",
+      "hint": "Askerlerin ve sivillerin savaşın psikolojik etkilerine maruz kaldığı inceleme alanı.",
+      "difficulty": 3
+    },
+    {
+      "term": "Yıldız haritası",
+      "hint": "Bir kişinin doğum zamanına göre gökyüzünde bulunan yıldızların düzeni.",
+      "difficulty": 2
+    },
+    {
+      "term": "Hindistan cevizi",
+      "hint": "Asya ve Pasifik adalarında yetişen, bol besin ve sıvı sağlayan bir meyve.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ütopya",
+      "hint": "Mükemmel bir toplum tasarımı, hayal edilen ideal bir dünya.",
+      "difficulty": 3
+    },
+    {
+      "term": "Don Quijote",
+      "hint": "İspanyol edebiyatının en ünlü deliliği, rüzgar değirmenlerine karşı savaşan kahramanı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cehennem",
+      "hint": "Edebiyat ve dinlerde, kötülerin cezalandırıldığı karanlık yer.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pablo Neruda",
+      "hint": "Şiirleriyle tanınan, Nobel ödüllü Şilili şair.",
+      "difficulty": 3
+    },
+    {
+      "term": "Sinema ikonu",
+      "hint": "Sinema tarihinin en tanınmış ve etkili figürlerinden biri.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pulp Fiction",
+      "hint": "Karmaşık zaman dilimleri ve olay örgüsüyle ünlü Tarantino filmi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kurt Vonnegut",
+      "hint": "Bilim kurgu ve hiciv dolu eserleriyle tanınan Amerikalı yazar.",
+      "difficulty": 3
+    },
+    {
+      "term": "Düşmanımın düşmanı dostumdur",
+      "hint": "Politik ve stratejik bir deyim",
+      "difficulty": 3
+    }
+  ]
+}

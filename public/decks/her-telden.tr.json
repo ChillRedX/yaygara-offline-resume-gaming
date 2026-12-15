@@ -1,0 +1,248 @@
+{
+  "id": "her-telden.tr",
+  "name": "Her telden deste",
+  "language": "tr",
+  "difficulty": "medium",
+  "words": [
+    {
+      "term": "Kuaför",
+      "hint": "Saç kesimi ve bakımı yapılan salon.",
+      "difficulty": 1
+    },
+    {
+      "term": "Paydaş",
+      "hint": "Bir işte ortak çıkarı bulunan taraf.",
+      "difficulty": 2
+    },
+    {
+      "term": "Eli yüzü düzgün",
+      "hint": "Görünüşü fena olmayan kimseler için kullanılan deyim.",
+      "difficulty": 2
+    },
+    {
+      "term": "Allah vergisi",
+      "hint": "Doğuştan gelen yetenekler için söylenen ifade.",
+      "difficulty": 2
+    },
+    {
+      "term": "Taşıyıcı anne",
+      "hint": "Başkası adına bebeği dokuz ay karnında büyüten kadın.",
+      "difficulty": 2
+    },
+    {
+      "term": "Elips",
+      "hint": "Basık daireyi andıran oval geometrik şekil.",
+      "difficulty": 2
+    },
+    {
+      "term": "Eloğlu",
+      "hint": "Yabancı, dışarıdan kimseler için kullanılan halk deyişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Esans",
+      "hint": "Parfümün yoğun kokulu özü.",
+      "difficulty": 2
+    },
+    {
+      "term": "Abiye",
+      "hint": "Davetlerde giyilen şık gece kıyafeti.",
+      "difficulty": 2
+    },
+    {
+      "term": "Emlak vergisi",
+      "hint": "Ev ve arsa sahiplerinin belediyeye ödediği yıllık bedel.",
+      "difficulty": 2
+    },
+    {
+      "term": "Altın gol",
+      "hint": "Uzatmalarda atılan ve maçı anında bitiren eski futbol kuralı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Bacak omuza",
+      "hint": "Cinsel ilişki sırasında kadının ayaklarının yukarı doğru kaldırıldığı pozisyon.",
+      "difficulty": 3
+    },
+    {
+      "term": "Jülyen",
+      "hint": "Sebzeleri ince uzun çubuklar halinde doğrama tekniği.",
+      "difficulty": 3
+    },
+    {
+      "term": "Oltu taşı",
+      "hint": "Erzurum yöresinden çıkarılan, tespih yapımında kullanılan siyah süs madeni.",
+      "difficulty": 3
+    },
+    {
+      "term": "Merdiven",
+      "hint": "Katlar arasında basamaklarla inip çıkılan yapı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Halı",
+      "hint": "Zemine serilen desenli yaygı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Papağan",
+      "hint": "Konuşmayı taklit edebilen renkli kuş.",
+      "difficulty": 1
+    },
+    {
+      "term": "Çilek",
+      "hint": "Üzeri çekirdekli kırmızı bahçe meyvesi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Brokoli",
+      "hint": "Minik ağaca benzeyen yeşil sebze.",
+      "difficulty": 1
+    },
+    {
+      "term": "Hemşire",
+      "hint": "Hastanede iğne yapıp hastayla ilgilenen sağlıkçı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Boks",
+      "hint": "Eldivenle yapılan yumruk sporu.",
+      "difficulty": 1
+    },
+    {
+      "term": "Rüya",
+      "hint": "Uykuda görülen hayali olaylar.",
+      "difficulty": 1
+    },
+    {
+      "term": "Güneş kremi",
+      "hint": "Cildi yanıklardan koruyan losyon.",
+      "difficulty": 1
+    },
+    {
+      "term": "Ampul",
+      "hint": "Vidalanarak takılan aydınlatma elemanı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Fermuar",
+      "hint": "Ceketleri açıp kapamaya yarayan dişli mekanizma.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kulak misafiri",
+      "hint": "Başkalarının konuşmasını istemeden duyma.",
+      "difficulty": 2
+    },
+    {
+      "term": "Keloğlan",
+      "hint": "Masalların saçsız kurnaz kahramanı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Nuh'un gemisi",
+      "hint": "Tufandan canlıları çifter çifter kurtaran efsanevi taşıt.",
+      "difficulty": 2
+    },
+    {
+      "term": "Spam",
+      "hint": "İstenmeyen toplu elektronik iletiler.",
+      "difficulty": 2
+    },
+    {
+      "term": "Opera",
+      "hint": "Şan ağırlıklı sahnelenen klasik müzik eseri.",
+      "difficulty": 2
+    },
+    {
+      "term": "Pamukkale",
+      "hint": "Beyaz travertenleriyle ünlü Denizli harikası.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kapadokya",
+      "hint": "Balonlarıyla ünlü peribacaları diyarı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ekvator",
+      "hint": "Dünyayı ikiye bölen hayali çizgi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kutup Yıldızı",
+      "hint": "Yön bulmada kullanılan sabit gök cismi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Aşı",
+      "hint": "Hastalıklardan korunmak için yapılan iğne.",
+      "difficulty": 2
+    },
+    {
+      "term": "Röntgen",
+      "hint": "Kemikleri görüntüleyen tıbbi ışın.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kefil",
+      "hint": "Borç ödenmezse sorumluluğu üstlenen kişi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Jet lag",
+      "hint": "Uzun uçuşlarda saat farkından kaynaklanan yorgunluk.",
+      "difficulty": 3
+    },
+    {
+      "term": "Alibi",
+      "hint": "Şüphelinin olay anında başka yerde olduğunu gösteren kanıt.",
+      "difficulty": 3
+    },
+    {
+      "term": "Jüri",
+      "hint": "Yarışmalarda puan veren değerlendirme kurulu.",
+      "difficulty": 2
+    },
+    {
+      "term": "Diplomat",
+      "hint": "Ülkesini yurt dışında temsil eden görevli.",
+      "difficulty": 2
+    },
+    {
+      "term": "Muhtar",
+      "hint": "Mahallenin seçimle gelen yöneticisi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kredi notu",
+      "hint": "Bankaların borç verirken baktığı güvenilirlik puanı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Silüet",
+      "hint": "Bir şeyin yalnızca dış hatlarıyla beliren karaltısı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cosplay",
+      "hint": "Sevilen karakterlerin kostümlerine bürünme hobisi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Smaç",
+      "hint": "Filenin üstünden sertçe yere çakılan vuruş.",
+      "difficulty": 2
+    },
+    {
+      "term": "Katarsis",
+      "hint": "Sanat yoluyla duygusal arınma yaşama.",
+      "difficulty": 3
+    },
+    {
+      "term": "Şark kurnazı",
+      "hint": "Kısa yoldan çıkar sağlamaya çalışan uyanık.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "cetin-ceviz.tr",
+  "name": "Çetin ceviz destesi",
+  "language": "tr",
+  "difficulty": "hard",
+  "words": [
+    {
+      "term": "Teras",
+      "hint": "Çatı katında ya da bahçede üstü açık oturma alanı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yangın musluğu",
+      "hint": "İtfaiyecilerin hortum bağladığı kaldırım kenarındaki kırmızı donanım.",
+      "difficulty": 1
+    },
+    {
+      "term": "Yaya geçidi",
+      "hint": "Sürücülerin durup yürüyenlere yol verdiği çizgili şerit.",
+      "difficulty": 1
+    },
+    {
+      "term": "Eğri",
+      "hint": "Düz olmayan, bükük hat.",
+      "difficulty": 1
+    },
+    {
+      "term": "Şelale",
+      "hint": "Suyun yüksekten çağlayarak döküldüğü doğa harikası.",
+      "difficulty": 1
+    },
+    {
+      "term": "Köfte ekmek",
+      "hint": "Stadyum çıkışlarının klasiği olan, ızgara kokulu pratik atıştırmalık.",
+      "difficulty": 1
+    },
+    {
+      "term": "Örümcek ağı",
+      "hint": "Sekiz bacaklı canlının avını yakalamak için kurduğu yapışkan tuzak.",
+      "difficulty": 1
+    },
+    {
+      "term": "Epilasyon",
+      "hint": "İstenmeyen tüylerden kalıcı olarak kurtulma işlemi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Binbaşı",
+      "hint": "Orduda tabur komutanlığı yapan subay rütbesi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kuduz",
+      "hint": "Isırıkla bulaşan, köpeklerle anılan ölümcül hastalık.",
+      "difficulty": 2
+    },
+    {
+      "term": "Fabl",
+      "hint": "Hayvanların konuşturulduğu ders verici kısa öykü.",
+      "difficulty": 2
+    },
+    {
+      "term": "Rüya tabiri",
+      "hint": "Uykuda görülenlerin anlamlarını yorumlama işi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Möbleli",
+      "hint": "Eşyalarıyla birlikte kiralanan daireler için kullanılan sıfat.",
+      "difficulty": 3
+    },
+    {
+      "term": "Danalar girmiş bostana",
+      "hint": "Dandini dandini dastana diye başlayan ninninin devamı.",
+      "difficulty": 3
+    },
+    {
+      "term": "Pabucu dama atılmak",
+      "hint": "Gözden düşüp değerini yitirmeyi anlatan deyim.",
+      "difficulty": 3
+    },
+    {
+      "term": "Jübile",
+      "hint": "Sporcunun kariyerini özel bir törenle noktalaması.",
+      "difficulty": 3
+    },
+    {
+      "term": "Nihale",
+      "hint": "Sıcak tencerenin altına konan koruyucu altlık.",
+      "difficulty": 3
+    },
+    {
+      "term": "Tapaj hatası",
+      "hint": "Klavyede aceleyle yanlış tuşa basılmasından doğan yazım kusuru.",
+      "difficulty": 3
+    },
+    {
+      "term": "Gamze",
+      "hint": "Gülünce yanakta beliren çukur.",
+      "difficulty": 1
+    },
+    {
+      "term": "Vinç",
+      "hint": "Ağır yükleri kaldıran dev inşaat makinesi.",
+      "difficulty": 1
+    },
+    {
+      "term": "Testere",
+      "hint": "Tahtayı dişli ağzıyla kesen alet.",
+      "difficulty": 1
+    },
+    {
+      "term": "Paspas",
+      "hint": "Yerleri ıslak silmeye yarayan saplı temizlik gereci.",
+      "difficulty": 1
+    },
+    {
+      "term": "Posta kutusu",
+      "hint": "Apartman girişinde mektupların bırakıldığı bölme.",
+      "difficulty": 1
+    },
+    {
+      "term": "Paten",
+      "hint": "Ayağa giyilen tekerlekli hızlı gezinme aracı.",
+      "difficulty": 1
+    },
+    {
+      "term": "Uyurgezer",
+      "hint": "Geceleri farkında olmadan kalkıp dolaşan kimse.",
+      "difficulty": 1
+    },
+    {
+      "term": "Kalemtıraş",
+      "hint": "Kurşun uçları sivriltmeye yarayan minik alet.",
+      "difficulty": 1
+    },
+    {
+      "term": "Uyku tulumu",
+      "hint": "Kampta içine girilerek gecelenen fermuarlı örtü.",
+      "difficulty": 1
+    },
+    {
+      "term": "Astral seyahat",
+      "hint": "Ruhun bedenden ayrılıp gezindiği iddia edilen deneyim.",
+      "difficulty": 2
+    },
+    {
+      "term": "Midye dolma",
+      "hint": "İçi baharatlı pirinçle sunulan limonlu deniz kabuklusu.",
+      "difficulty": 2
+    },
+    {
+      "term": "Salep",
+      "hint": "Kışın üzerine tarçın serpilen sıcak sütlü içecek.",
+      "difficulty": 2
+    },
+    {
+      "term": "Naklen yayın",
+      "hint": "Bir olayın gerçekleştiği anda ekrana aktarılması.",
+      "difficulty": 2
+    },
+    {
+      "term": "Cibinlik",
+      "hint": "Sivrisineklerden korunmak için yatağın üstüne kurulan tül.",
+      "difficulty": 2
+    },
+    {
+      "term": "Mesai",
+      "hint": "İşyerinde geçirilen çalışma saatleri.",
+      "difficulty": 2
+    },
+    {
+      "term": "Langırt",
+      "hint": "Kollarla oynanan masa üstü top oyunu.",
+      "difficulty": 2
+    },
+    {
+      "term": "Kına gecesi",
+      "hint": "Düğünden önce gelinin avucunun kırmızıya boyandığı eğlence.",
+      "difficulty": 2
+    },
+    {
+      "term": "Işın kılıcı",
+      "hint": "Bilim kurgu filmlerinin parlayan efsanevi silahı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Disket",
+      "hint": "Bilgisayarların eski kare veri saklama aracı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Vampir",
+      "hint": "Kan emerek beslenen efsanevi gece yaratığı.",
+      "difficulty": 2
+    },
+    {
+      "term": "Ekose",
+      "hint": "Kareli kumaş deseni.",
+      "difficulty": 2
+    },
+    {
+      "term": "Açık artırma",
+      "hint": "En yüksek teklifi verenin ürünü aldığı satış yöntemi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Noter",
+      "hint": "Resmi belgeleri onaylayan hukuk görevlisi.",
+      "difficulty": 2
+    },
+    {
+      "term": "Sümerler",
+      "hint": "Yazıyı bulan ilk uygarlık.",
+      "difficulty": 2
+    },
+    {
+      "term": "Anagram",
+      "hint": "Harflerin yeri değiştirilerek elde edilen yeni kelime.",
+      "difficulty": 3
+    }
+  ]
+}
