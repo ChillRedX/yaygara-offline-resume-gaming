@@ -62,7 +62,7 @@ export function HomePage() {
   const navigate = useNavigate();
   const resetSetup = useGameStore((state) => state.resetSetup);
   const resumeSavedMatch = useGameStore((state) => state.resumeSavedMatch);
-  const [hasSavedMatch] = useState(() => loadSavedMatch() !== null);
+  const [savedMatch] = useState(loadSavedMatch);
   const [isHowToPlayOpen, setIsHowToPlayOpen] = useState(false);
   const [isAboutOpen, setIsAboutOpen] = useState(false);
   const { t, getLocalizedPath } = useTranslations();
@@ -76,6 +76,11 @@ export function HomePage() {
       navigate(getLocalizedPath('play'));
     }
   };
+  const savedTeamsSummary = savedMatch?.teams.map((team) => {
+    const players = team.members?.filter(Boolean) ?? [];
+    const playerSummary = players.length > 0 ? ` (${players.join(', ')})` : '';
+    return `${team.name}${playerSummary}: ${team.score}`;
+  }).join(' — ');
   return (
     <div className="flex flex-col items-center justify-center h-screen-dvh bg-transparent p-6 text-center overflow-hidden relative">
       <ThemeToggle className="!fixed !top-4 !right-4 z-50 shadow-lg" />
@@ -118,13 +123,17 @@ export function HomePage() {
           className="w-full space-y-6"
         >
           <LanguageSelector />
-          {hasSavedMatch && (
+          {savedMatch && (
             <Button
               onClick={handleResumeGame}
               variant="outline"
-              className="w-full text-lg font-bold h-14 rounded-2xl shadow-md"
+              className="w-full h-auto min-h-14 flex-col whitespace-normal rounded-2xl px-4 py-3 text-lg font-bold shadow-md"
             >
-              {t('home.resumeGame')}
+              <span>{t('home.resumeGame')}</span>
+              <span className="text-sm font-medium leading-snug">{savedTeamsSummary}</span>
+              <span className="text-xs font-normal opacity-75">
+                {t('home.savedMatchRound', { round: savedMatch.round })}
+              </span>
             </Button>
           )}
           <Button

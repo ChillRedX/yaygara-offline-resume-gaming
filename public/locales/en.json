@@ -6,6 +6,7 @@
     "about": "About",
     "startGame": "Set Up Game",
     "resumeGame": "Resume Match",
+    "savedMatchRound": "Round {round}",
     "footer": " "
   },
   "setup": {

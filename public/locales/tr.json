@@ -6,6 +6,7 @@
     "about": "Hakkında",
     "startGame": "Oyunu Kur",
     "resumeGame": "Oyuna Devam Et",
+    "savedMatchRound": "{round}. Tur",
     "footer": " "
   },
   "setup": {

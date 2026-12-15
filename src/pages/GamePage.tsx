@@ -52,7 +52,7 @@ const PlayingScreen = () => {
   const {
     currentWord, timeLeft, handleCorrect, handlePass, tick,
     lastGuessedWord, lastPassedWord, undoLastAction, endTurn,
-    resetGame, turnDuration, gameStatus, unseenWords,
+    turnDuration, gameStatus, unseenWords,
     isPaused, setIsPaused, theme, teams, currentTeamIndex
   } = useGameStore(useShallow((state) => ({
     currentWord: state.currentWord,
@@ -64,7 +64,6 @@ const PlayingScreen = () => {
     lastPassedWord: state.lastPassedWord,
     undoLastAction: state.undoLastAction,
     endTurn: state.endTurn,
-    resetGame: state.resetGame,
     turnDuration: state.turnDuration,
     gameStatus: state.gameStatus,
     unseenWords: state.unseenWords,
@@ -122,7 +121,7 @@ const PlayingScreen = () => {
   const handleConfirmEndGame = () => {
     const state = useGameStore.getState();
     track('game_abandon', { ...gameEventProps(state), round: state.round });
-    resetGame();
+    saveCurrentMatch();
     navigate(`/${language}`);
   };
 
