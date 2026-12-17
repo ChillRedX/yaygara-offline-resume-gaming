@@ -43,6 +43,15 @@ const getServiceWorkerContainer = (): ServiceWorkerContainer | undefined => {
   }
 };
 
+const isMetaInAppBrowser = (): boolean => {
+  try {
+    return typeof navigator !== 'undefined' && /(FBAN|FBAV|Instagram)/i.test(navigator.userAgent);
+  } catch (error) {
+    console.warn('Could not inspect browser user agent.', error);
+    return false;
+  }
+};
+
 // Preload components and decks in the background for instant navigation and offline support
 const preloadAssets = () => {
   // Wait for initial render and idle time
@@ -148,7 +157,7 @@ createRoot(document.getElementById('root')!).render(
     </ErrorBoundary>
   </StrictMode>,
 )
-if (import.meta.env.PROD && getServiceWorkerContainer()) {
+if (import.meta.env.PROD && getServiceWorkerContainer() && !isMetaInAppBrowser()) {
   try {
     registerSW({
       immediate: true,
