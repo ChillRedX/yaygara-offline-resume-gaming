@@ -143,12 +143,44 @@ type SavedMatch = Pick<GameState,
 >;
 const SAVED_MATCH_KEY = 'yaygara-saved-match';
 const ACTIVE_GAME_STATUSES: GameStatus[] = ['get-ready', 'playing', 'turn-summary'];
+const getLocalStorage = (): Storage | undefined => {
+  try {
+    if (typeof localStorage === 'undefined') return undefined;
+    return localStorage;
+  } catch (error) {
+    console.warn('Local storage is unavailable.', error);
+    return undefined;
+  }
+};
+const safeStorage = {
+  getItem: (key: string): string | null => {
+    try {
+      return getLocalStorage()?.getItem(key) ?? null;
+    } catch (error) {
+      console.warn('Could not read from local storage.', error);
+      return null;
+    }
+  },
+  setItem: (key: string, value: string): void => {
+    try {
+      getLocalStorage()?.setItem(key, value);
+    } catch (error) {
+      console.warn('Could not write to local storage.', error);
+    }
+  },
+  removeItem: (key: string): void => {
+    try {
+      getLocalStorage()?.removeItem(key);
+    } catch (error) {
+      console.warn('Could not remove from local storage.', error);
+    }
+  },
+};
 const clearSavedMatch = () => {
-  if (typeof localStorage !== 'undefined') localStorage.removeItem(SAVED_MATCH_KEY);
+  safeStorage.removeItem(SAVED_MATCH_KEY);
 };
 export const loadSavedMatch = (): SavedMatch | null => {
-  if (typeof localStorage === 'undefined') return null;
-  const serializedMatch = localStorage.getItem(SAVED_MATCH_KEY);
+  const serializedMatch = safeStorage.getItem(SAVED_MATCH_KEY);
   if (!serializedMatch) return null;
   try {
     const savedMatch: unknown = JSON.parse(serializedMatch);
@@ -222,7 +254,7 @@ const saveMatch = (state: GameState) => {
       totalPasses: state.totalPasses,
       totalUndos: state.totalUndos,
     };
-    localStorage.setItem(SAVED_MATCH_KEY, JSON.stringify(savedMatch));
+    safeStorage.setItem(SAVED_MATCH_KEY, JSON.stringify(savedMatch));
   }
 };
 export const useGameStore = create<GameState>()(
@@ -567,7 +599,7 @@ export const useGameStore = create<GameState>()(
     })),
     {
       name: 'yaygara-storage',
-      storage: createJSONStorage(() => localStorage),
+      storage: createJSONStorage(() => safeStorage),
       partialize: (state) => {
         const { translations, ...rest } = state;
         return rest;

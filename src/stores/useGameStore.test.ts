@@ -133,6 +133,25 @@ describe('useGameStore', () => {
     expect(store().gameId).not.toBe(previousGameId);
     expect(loadSavedMatch()?.gameId).toBe(store().gameId);
   });
+
+  test('continues gameplay when local storage is blocked', () => {
+    const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
+    Object.defineProperty(globalThis, 'localStorage', {
+      configurable: true,
+      get() {
+        throw new Error('Storage access is blocked');
+      },
+    });
+
+    try {
+      expect(loadSavedMatch()).toBeNull();
+      expect(() => store().tick()).not.toThrow();
+    } finally {
+      if (descriptor) {
+        Object.defineProperty(globalThis, 'localStorage', descriptor);
+      }
+    }
+  });
 });
 
 test('shuffle is a permutation and does not mutate its input', () => {

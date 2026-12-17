@@ -1,6 +1,7 @@
 import { defineConfig } from "vite";
 import path from "path";
 import react from "@vitejs/plugin-react";
+import { VitePWA } from "vite-plugin-pwa";
 import fs from 'node:fs';
 function localizeHTMLPlugin() {
   const languages = ['en', 'tr'] as const;
@@ -250,7 +251,22 @@ function versionInjectorPlugin() {
 export default () => {
   const pkg = JSON.parse(fs.readFileSync(path.resolve(__dirname, 'package.json'), 'utf-8'));
   return defineConfig({
-    plugins: [react(), localizeHTMLPlugin(), generateDecksManifestPlugin(), generateAssetsManifestPlugin(), versionInjectorPlugin()],
+    base: '/',
+    plugins: [
+      react(),
+      localizeHTMLPlugin(),
+      generateDecksManifestPlugin(),
+      generateAssetsManifestPlugin(),
+      versionInjectorPlugin(),
+      VitePWA({
+        registerType: 'autoUpdate',
+        manifest: false,
+        workbox: {
+          navigateFallback: 'index.html',
+          globPatterns: ['**/*.{js,css,html,ico,png,svg,json}'],
+        },
+      }),
+    ],
     build: {
       minify: true,
       rollupOptions: {

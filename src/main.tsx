@@ -21,6 +21,7 @@ import { RootRedirector } from '@/components/RootRedirector';
 import { ThemeManager } from '@/components/ThemeManager';
 import { preloadTranslations, refreshTranslations } from '@/lib/i18n';
 import { SuspenseLayout } from '@/components/SuspenseLayout';
+import { registerSW } from 'virtual:pwa-register';
 
 // Preload all language files on app startup for instant language switching
 preloadTranslations();
@@ -31,6 +32,16 @@ const GamePage = lazy(() => import('@/pages/GamePage').then(m => ({ default: m.G
 const ScoreboardPage = lazy(() => import('@/pages/ScoreboardPage').then(m => ({ default: m.ScoreboardPage })));
 
 import { fetchDecksManifest, fetchFullDeck } from '@/lib/decks';
+
+const getServiceWorkerContainer = (): ServiceWorkerContainer | undefined => {
+  try {
+    if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return undefined;
+    return navigator.serviceWorker;
+  } catch (error) {
+    console.warn('Service workers are unavailable in this browser.', error);
+    return undefined;
+  }
+};
 
 // Preload components and decks in the background for instant navigation and offline support
 const preloadAssets = () => {
@@ -49,19 +60,8 @@ const preloadAssets = () => {
           // Force a background refresh of translation files from the network for immediate UI update
           await refreshTranslations().catch(() => { });
 
-          // 3. Trigger Service Worker to refresh its entire cache from network
-          if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
-            console.log('Configuring SW and requesting background cache refresh...');
-            const telemetryUrl = getTelemetryUrl();
-            navigator.serviceWorker.controller.postMessage({ 
-              type: 'SET_CONFIG', 
-              telemetryUrl: telemetryUrl 
-            });
-            navigator.serviceWorker.controller.postMessage({ type: 'REFRESH_CACHE' });
-          }
-
-          const filenames = await fetchDecksManifest();
           // Preload decks sequentially to avoid network congestion
+          const filenames = await fetchDecksManifest();
           filenames.forEach((filename: string, index: number) => {
             setTimeout(() => {
               fetchFullDeck(filename).catch(() => { });
@@ -148,34 +148,15 @@ createRoot(document.getElementById('root')!).render(
     </ErrorBoundary>
   </StrictMode>,
 )
-if ('serviceWorker' in navigator && import.meta.env.PROD) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/service-worker.js').then(registration => {
-      console.log('SW registered: ', registration);
-      
-      // Ensure the newly registered SW also gets the config
-      const sendConfig = () => {
-        const sw = registration.active || registration.waiting || registration.installing;
-        if (sw) {
-          sw.postMessage({ 
-            type: 'SET_CONFIG', 
-            telemetryUrl: getTelemetryUrl() 
-          });
-        }
-      };
-
-      if (registration.active) {
-        sendConfig();
-      } else {
-        registration.addEventListener('updatefound', () => {
-          const newWorker = registration.installing;
-          newWorker?.addEventListener('statechange', () => {
-            if (newWorker.state === 'activated') sendConfig();
-          });
-        });
-      }
-    }).catch(registrationError => {
-      console.log('SW registration failed: ', registrationError);
+if (import.meta.env.PROD && getServiceWorkerContainer()) {
+  try {
+    registerSW({
+      immediate: true,
+      onRegisterError(error) {
+        console.error('Service-worker registration failed:', error);
+      },
     });
-  });
+  } catch (error) {
+    console.error('Could not register the service worker.', error);
+  }
 }
